@@ -7,3 +7,4 @@ git commit -m "message" -  will tell git to save all your  changes
 git push - will save changes in GITHUB
 
 git checkout -b new_branch - will create a new branch
+git checkout <branch> - will change to <branch>
