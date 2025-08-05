@@ -2,9 +2,15 @@ THis is a file
 
 git clone <repo> - will clone a github repository
 git add . - will tell git all the changes you have made from the last commit
+git status - will show you what changes have been added
 git commit -m "message" -  will tell git to save all your  changes
 
-git push - will save changes in GITHUB
+git push --set-upstream origin <branch_name> - will save changes in GITHUB
 
-git checkout -b new_branch - will create a new branch
+git checkout -b <new_branch> - will create a <new_branch> and move to <new_branch>
 git checkout <branch> - will change to <branch>
+git branch - see which branch you are in
+
+git pull - copies all the differences from github
+
+finish
